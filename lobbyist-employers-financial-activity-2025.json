@@ -364,6 +364,11 @@
     ]
   },
   {
+    "id": "1495457",
+    "name": "26101 LLC AND AFFILIATED ENTITY BGH CAPITAL PTY LTD.",
+    "quarters": []
+  },
+  {
     "id": "1459444",
     "name": "26NORTH PARTNERS LP",
     "quarters": [
@@ -3793,7 +3798,7 @@
         "session": "2025-2026",
         "generalLobbying": 0,
         "pucLobbying": 0,
-        "lobbiedOn": "Legislature, re: AB 1776; AB 2253; AB 817. Office of the Governor, re: AB 2253; AB 817.Department of Pesticide Regulation, re: Pesticide Treated Seeds. Office of Environmental Heal Hazard Assessment, re: 1,4-Dioxane in Drinking Water issues; Inhalation Unit Risk Factor for Acrolein; Inhalation Unit Risk Factor for Ethylene Oxide; 1?Bromopropane and Diethanolamine issues. CalRecycle, re: Individual Source Reduction Plan; SB 54; Proposed Producer Responsibility Plan. CalOSHA, re: Workplace Violence issues; Heat Illness Prevention. California Air Resources Board, re: Air Toxics Reduction issues."
+        "lobbiedOn": "Legislature, re: AB 1776; AB 2253; AB 817. Office of the Governor, re: AB 2253; AB 817.Department of Pesticide Regulation, re: Pesticide Treated Seeds. Office of Environmental Health Hazard Assessment, re: 1,4-Dioxane in Drinking Water issues; Inhalation Unit Risk Factor for Acrolein; Inhalation Unit Risk Factor for Ethylene Oxide; 1?Bromopropane and Diethanolamine issues. CalRecycle, re: Individual Source Reduction Plan; SB 54; Proposed Producer Responsibility Plan. CalOSHA, re: Workplace Violence issues; Heat Illness Prevention. California Air Resources Board, re: Air Toxics Reduction issues."
       }
     ]
   },
@@ -11088,7 +11093,7 @@
         "session": "2025-2026",
         "generalLobbying": 33263.93,
         "pucLobbying": 0,
-        "lobbiedOn": "Legislature, re: AB 1603; SB 295; Autonomous Equipment; AB 1881; Greenhouse Gas Reduction Fund Reporting issues; Funding Agricultural Replacement Measures for Emission Reductions Program; AB 2244; Safe and Affordable Funding for Equity and Resilience program; Wildfire budget proposal; SB 716; AB 2218; AB 817. California Department of Food and Agriculture, re: Irrigated Lands Regulatory Program; SB 54; Land Equity issues; Invasive Species issues; Safe and Affordable Funding for Equity and Resilience program. Department of Pesticide Regulation, re: Sustainable Pest Management issues. CalRecycle, re: Individual Source Reduction Plan; SB 54. California Air Resources Board, re: Sustainable Groundwater Management Act; fertilizer issues; Modeling NOx issues; Funding Agricultural Replacement Measures for Emission Reductions Program; SB 253; Greenhouse Gas reporting issues. Office fo the Governor, re: AB 2646; Autonomous Equipment; Wildfire budget proposal; Greenhouse Gas Reduction Fund Reporting issues; Safe and Affordable Funding for Equity and Resilience program; AB 2218; AB 2244; AB 817; AB 1881. California Department of Industrial Relations, re: Autonomous Equipment. Office of Environmental Heal Hazard Assessment, re: Prop 65; Naturally Occurring Chemicals Regulation."
+        "lobbiedOn": "Legislature, re: AB 1603; SB 295; Autonomous Equipment; AB 1881; Greenhouse Gas Reduction Fund Reporting issues; Funding Agricultural Replacement Measures for Emission Reductions Program; AB 2244; Safe and Affordable Funding for Equity and Resilience program; Wildfire budget proposal; SB 716; AB 2218; AB 817. California Department of Food and Agriculture, re: Irrigated Lands Regulatory Program; SB 54; Land Equity issues; Invasive Species issues; Safe and Affordable Funding for Equity and Resilience program. Department of Pesticide Regulation, re: Sustainable Pest Management issues. CalRecycle, re: Individual Source Reduction Plan; SB 54. California Air Resources Board, re: Sustainable Groundwater Management Act; fertilizer issues; Modeling NOx issues; Funding Agricultural Replacement Measures for Emission Reductions Program; SB 253; Greenhouse Gas reporting issues. Office fo the Governor, re: AB 2646; Autonomous Equipment; Wildfire budget proposal; Greenhouse Gas Reduction Fund Reporting issues; Safe and Affordable Funding for Equity and Resilience program; AB 2218; AB 2244; AB 817; AB 1881. California Department of Industrial Relations, re: Autonomous Equipment. Office of Environmental Health Hazard Assessment, re: Prop 65; Naturally Occurring Chemicals Regulation."
       }
     ]
   },
@@ -13245,6 +13250,13 @@
         "generalLobbying": 17634.45,
         "pucLobbying": 0,
         "lobbiedOn": "State Legislature re: AB 928, AB 1382, AB 1999, AB 2010, SB 1135, SB 1212, SB 1250, SB 1288, SB 1296, AB 2344, AB 1733, STATE BUDGET"
+      },
+      {
+        "quarter": "7th",
+        "session": "2025-2026",
+        "generalLobbying": 15000,
+        "pucLobbying": 0,
+        "lobbiedOn": "State Legislature re: AB 1733, AB 1999, AB 2010, AB 2344, SB 1135, SB 1250, SB 1288, SB 1296, STATE BUDGET"
       }
     ]
   },
@@ -13302,6 +13314,11 @@
         "lobbiedOn": "Legislature, Veterinary Medical Board, Physical Therapy Board RE: issues related to animal physical rehabilitation, animal physical therapy, and Sunset Review."
       }
     ]
+  },
+  {
+    "id": "1467858",
+    "name": "ANIMAL POLICY GROUP",
+    "quarters": []
   },
   {
     "id": "1490241",
@@ -26338,7 +26355,7 @@
   },
   {
     "id": "1234539",
-    "name": "BOLSA CHICA LAND TRUST, A NON-PROFIT CORPORATION",
+    "name": "BOLSA CHICA LAND TRUST A NON-PROFIT CORPORATION",
     "quarters": [
       {
         "quarter": "1st",
@@ -27349,6 +27366,11 @@
     ]
   },
   {
+    "id": "1499023",
+    "name": "BRENTWOOD HOMEOWNERS ASSOCIATION",
+    "quarters": []
+  },
+  {
     "id": "1490722",
     "name": "BRENTWOOD, CITY OF",
     "quarters": [
@@ -27786,7 +27808,7 @@
       {
         "quarter": "7th",
         "session": "2025-2026",
-        "generalLobbying": 0,
+        "generalLobbying": 11240.1,
         "pucLobbying": 0,
         "lobbiedOn": "Legislature - CalEPA regarding CalEnviroScreen, Governor's Office regarding CalEnviroScreen."
       }
@@ -32137,7 +32159,7 @@
         "session": "2025-2026",
         "generalLobbying": 2147.5,
         "pucLobbying": 0,
-        "lobbiedOn": "Legislature, re: AB 817; SB 295; AB 718; SB 617. Office of the Governor, re: AB 817; SB 716. CalRecycle, re: Individual Source Reduction Plan; SB 54; Proposed Producer Responsibility Plan. Office of Environmental Health Hazard Assessment, re: 1?Bromopropane and Diethanolamine issues; Naturally Occurring Chemicals Regulation; Prop 65. CalOSHA, re: Heat Illness Prevention. California Department of Food and Agriculture, re: Irrigated Lands Regulatory Program; SB 54; Land Equity issues. California Air Resources Board, re: SB 253; Greenhouse Gas Reduction reporting issues. Department of Pesticide Regulation, re: Sustainable Pest Management issues."
+        "lobbiedOn": "Legislature, re: AB 817; SB 295; AB 718; SB 617. Office of the Governor, re: AB 817; SB 716. CalRecycle, re: Individual Source Reduction Plan; SB 54; Proposed Producer Responsibility Plan. Office of Environmental Health Hazard Assessment, re: 1 Bromopropane and Diethanolamine issues; Naturally Occurring Chemicals Regulation; Prop 65. CalOSHA, re: Heat Illness Prevention. California Department of Food and Agriculture, re: Irrigated Lands Regulatory Program; SB 54; Land Equity issues. California Air Resources Board, re: SB 253; Greenhouse Gas Reduction reporting issues. Department of Pesticide Regulation, re: Sustainable Pest Management issues."
       }
     ]
   },
@@ -41965,7 +41987,7 @@
         "session": "2025-2026",
         "generalLobbying": 2260,
         "pucLobbying": 0,
-        "lobbiedOn": "CalRecycle, re: Proposed Producer Responsibility Plan; Individual Source Reduction Plan. Office of Environmental Health Hazard Assessment, re: 1?Bromopropane and Diethanolamine issues. California Department of Food and Agriculture, re: SB 54."
+        "lobbiedOn": "CalRecycle, re: Proposed Producer Responsibility Plan; Individual Source Reduction Plan. Office of Environmental Health Hazard Assessment, re: 1 Bromopropane and Diethanolamine issues. California Department of Food and Agriculture, re: SB 54."
       }
     ]
   },
@@ -52936,7 +52958,7 @@
       {
         "quarter": "7th",
         "session": "2025-2026",
-        "generalLobbying": 0,
+        "generalLobbying": 2000,
         "pucLobbying": 0,
         "lobbiedOn": "CALIFORNIA STATE LEGISLATURE REGARDING: AB 1954"
       }
@@ -54090,7 +54112,7 @@
         "session": "2025-2026",
         "generalLobbying": 8405,
         "pucLobbying": 0,
-        "lobbiedOn": "Legislature, re: SB 881; Glassy?Winged Sharpshooter funding; SB 295; Autonomous Equipment. CalRecycle, re: Individual Source Reduction Plan; SB 54; Proposed Producer Responsibility Plan. Office of the Governor, re: Glassy?Winged Sharpshooter funding; Autonomous Equipment. CalOSHA, re: Autonomous Equipment. Department of Industrial Relations, re: Autonomous Equipment. California Department of Food and Agriculture, re: Glassy?Winged Sharpshooter funding."
+        "lobbiedOn": "Legislature, re: SB 881; Glassy-Winged Sharpshooter funding; SB 295; Autonomous Equipment. CalRecycle, re: Individual Source Reduction Plan; SB 54; Proposed Producer Responsibility Plan. Office of the Governor, re: Glassy?Winged Sharpshooter funding; Autonomous Equipment. CalOSHA, re: Autonomous Equipment. Department of Industrial Relations, re: Autonomous Equipment. California Department of Food and Agriculture, re: Glassy?Winged Sharpshooter funding."
       }
     ]
   },
@@ -55107,7 +55129,7 @@
         "session": "2025-2026",
         "generalLobbying": 5045,
         "pucLobbying": 0,
-        "lobbiedOn": "Legislature, re: AB 1776; AB 2218; AB 2244; AB 817; AB 1881; SB 881; AB 2685. Office of the Governor, re: AB 2218; AB 2244; AB 817; AB 1881; AB 2227. CalRecycle, re: Individual Source Reduction Plan; SB 54. Office of Environmental Health Hazard Assessment, re: 1?Bromopropane and Diethanolamine issues. CalOSHA, re: Heat Illness Prevention. California Department of Food and Agriculture, re: Irrigated Lands Regulatory Program; SB 54; Land Equity issues; Invasive Species issues. California Air Resources Board, re: SB 253; Greenhouse Gas Reduction reporting. Department of Pesticide Regulation, re: Sustainable Pest Management. California Department of Public Health, re: AB 1264."
+        "lobbiedOn": "Legislature, re: AB 1776; AB 2218; AB 2244; AB 817; AB 1881; SB 881; AB 2685. Office of the Governor, re: AB 2218; AB 2244; AB 817; AB 1881; AB 2227. CalRecycle, re: Individual Source Reduction Plan; SB 54. Office of Environmental Health Hazard Assessment, re: 1 Bromopropane and Diethanolamine issues. CalOSHA, re: Heat Illness Prevention. California Department of Food and Agriculture, re: Irrigated Lands Regulatory Program; SB 54; Land Equity issues; Invasive Species issues. California Air Resources Board, re: SB 253; Greenhouse Gas Reduction reporting. Department of Pesticide Regulation, re: Sustainable Pest Management. California Department of Public Health, re: AB 1264."
       }
     ]
   },
@@ -63329,6 +63351,11 @@
     ]
   },
   {
+    "id": "1499036",
+    "name": "CHILD MIND INSTITUTE",
+    "quarters": []
+  },
+  {
     "id": "1231039",
     "name": "CHILD SUPPORT DIRECTORS ASSOCIATION",
     "quarters": [
@@ -67016,6 +67043,11 @@
         "lobbiedOn": "AB 1448, 2461, 2711, 2716; SB 868, 954."
       }
     ]
+  },
+  {
+    "id": "1498924",
+    "name": "CLEAN BATTERY PROJECT, LLC",
+    "quarters": []
   },
   {
     "id": "1254491",
@@ -75486,7 +75518,7 @@
       {
         "quarter": "7th",
         "session": "2025-2026",
-        "generalLobbying": 39000,
+        "generalLobbying": 125193.3,
         "pucLobbying": 0,
         "lobbiedOn": "AB 350, 1607, 1924, 2081, 2320, 2465, 2531, 2020, 2081; SB 16, 501, 1091, 1327, 811; LEGISLATURE RE: BUDGET ITEM: EMERGENCY RESPONSE ENHANCEMNET PROGRAM, TITLE IV-E STIPEND PROGRAM, FEXIBLE FAMILY SUPPORTS, FOSTER FAMILY AGENCY INSURANCE STABILIZATION, ADOPTION ASSISTANCE PROGRAM, COUNTY INDIGENT CARE, PUBLIC HOSPITAL SYSTEMS, MEDI-CAL ELIGIBILITY, CALFRESH ELGIBILITY, CALFRESH COUNTY MATCH WAIVER, HOLD HARMLESS PENALTIES, IHSS COST SHIFT REJECTIONS, H.R. 1, HOMELESSNESS HOUSING ASSISTANT PROGRAM (HHAP); LEGISLATURE RE: VEHICLE LICENSE FEE (VLF) BUDGET REIMBURSEMENT"
       }
@@ -85093,6 +85125,11 @@
     ]
   },
   {
+    "id": "1427937",
+    "name": "ECOSYSTEM INVESTMENT PARTNERS",
+    "quarters": []
+  },
+  {
     "id": "1460158",
     "name": "EDEN HOUSING, INC.",
     "quarters": [
@@ -85425,6 +85462,20 @@
         "generalLobbying": 19949.72,
         "pucLobbying": 0,
         "lobbiedOn": "BILLS (26-27): AB 2092, AB 2555, AB 2117, AB 1904, AB 2440, AB 2580, AB 1641, AB 2121, AB 2374, AB 1871, AB 2551, AB 1784, AB 2202, AB 2225, AB 2149, AB 2514, AB 1981, AB 2526, AB 2496, AB 2422, AB 2206, AB 2229, AB 1769, AB 2107, AB 1631, AB 2332, AB 2490 , SB 1048, SB 1006, SB 1255, SB 1054, SB 1067 , ACA 7, SB101"
+      },
+      {
+        "quarter": "6th",
+        "session": "2025-2026",
+        "generalLobbying": 19312.41,
+        "pucLobbying": 0,
+        "lobbiedOn": ""
+      },
+      {
+        "quarter": "7th",
+        "session": "2025-2026",
+        "generalLobbying": 12373.21,
+        "pucLobbying": 0,
+        "lobbiedOn": "Form 635 Issues and Agencies EdTrust-West 2026-27 Legislative Session 3rd Quarter (July 1, 2026 ? Sept 31, 2026) BILLS (26-27): AB 2092, AB 2555, AB 2117, AB 1904, AB 2440, AB 1641, AB 2121, AB 2374, AB 1871, AB 2551, AB 1784, AB 2202, AB 2225, AB 2149, AB 2514, AB 2460, AB 2325, AB 1534, AB 2236, AB 1204 SB 1048, SB 1006, SB 1255, SB 1054, SB 1067, SB 961 ACA 7, ACA 18"
       }
     ]
   },
@@ -97017,6 +97068,11 @@
     ]
   },
   {
+    "id": "1498381",
+    "name": "FWH MANAGEMENT COMPANY LLC DBA ENGINE VENTURES",
+    "quarters": []
+  },
+  {
     "id": "1323055",
     "name": "G.H. PALMER ASSOCIATES",
     "quarters": [
@@ -102774,9 +102830,9 @@
       {
         "quarter": "7th",
         "session": "2025-2026",
-        "generalLobbying": 19960.12,
+        "generalLobbying": 16960.12,
         "pucLobbying": 0,
-        "lobbiedOn": "Legislature, re: AB 2218; AB 2244; AB 2253; AB 817; AB 1881; AB 2779; SB 881; SB 295; Autonomous Equipment; SB 601; SB 54; Greenhouse Gas Reduction Fund; Funding Agricultural Replacement Measures for Emission Reductions Program; Safe and Affordable Funding for Equity and Resilience program; AB 817; AB 618; SB 716. Office of the Governor, re: AB 2218; AB 2244; AB 2253; AB 2227; AB 817; AB 1881; AB 2646; SB 716; Autonomous Equipment; Greenhouse Gas Reduction Fund; Safe and Affordable Funding for Equity and Resilience program; AB 716; Wildfire proposal. Department of Pesticide Regulation, re: Pesticide Treated Seeds. Office of Environmental Heal Hazard Assessment, re: 1,4-Dioxane in Drinking Water issues; 1?Bromopropane and Diethanolamine issues; Naturally Occurring Chemicals Regulation; Prop 65. CalRecycle, re: Individual Source Reduction Plan; SB 54; Proposed Producer Responsibility Plan. California Department of Food and Agriculture, re: Irrigated Lands Regulatory Program; SB 54; Land Equity issues; Invasive Species issues. California Air Resources Board, re: SB 253; Greenhouse Gas Reduction reporting."
+        "lobbiedOn": "Legislature, re: AB 2218; AB 2244; AB 2253; AB 817; AB 1881; AB 2779; SB 881; SB 295; Autonomous Equipment; SB 601; SB 54; Greenhouse Gas Reduction Fund; Funding Agricultural Replacement Measures for Emission Reductions Program; Safe and Affordable Funding for Equity and Resilience program; AB 817; AB 618; SB 716. Office of the Governor, re: AB 2218; AB 2244; AB 2253; AB 2227; AB 817; AB 1881; AB 2646; SB 716; Autonomous Equipment; Greenhouse Gas Reduction Fund; Safe and Affordable Funding for Equity and Resilience program; AB 716; Wildfire proposal. Department of Pesticide Regulation, re: Pesticide Treated Seeds. Office of Environmental Health Hazard Assessment, re: 1,4-Dioxane in Drinking Water issues; 1?Bromopropane and Diethanolamine issues; Naturally Occurring Chemicals Regulation; Prop 65. CalRecycle, re: Individual Source Reduction Plan; SB 54; Proposed Producer Responsibility Plan. California Department of Food and Agriculture, re: Irrigated Lands Regulatory Program; SB 54; Land Equity issues; Invasive Species issues. California Air Resources Board, re: SB 253; Greenhouse Gas Reduction reporting."
       }
     ]
   },
@@ -140547,6 +140603,11 @@
     ]
   },
   {
+    "id": "1498785",
+    "name": "MOZILLA CORPORATION",
+    "quarters": []
+  },
+  {
     "id": "1485461",
     "name": "MPH CROCKETT, LLC",
     "quarters": [
@@ -142765,7 +142826,7 @@
         "session": "2025-2026",
         "generalLobbying": 25162.34,
         "pucLobbying": 0,
-        "lobbiedOn": "AB 2026, AB 2216, AB 2218, SB 954, SB 958, SB 1108, SB 1135, SB 1180; Legislature: State Budget"
+        "lobbiedOn": "AB 2026, AB 2216, AB 2218, SB 675, SB 954, SB 958, SB 1108, SB 1135, SB 1180; Legislature: State Budget; California National Resources Agency: 30x30, Prop 4 implementation; California Department of Fish and Wildlife: Open position reductions, Prop 4 implementation"
       },
       {
         "quarter": "7th",
@@ -143567,6 +143628,61 @@
         "generalLobbying": 0,
         "pucLobbying": 0,
         "lobbiedOn": "AB 1349, AB 1720; CA Legislature and Governor's office RE: Ticketing, and small business issues"
+      }
+    ]
+  },
+  {
+    "id": "1471695",
+    "name": "NATIONAL LUBRICANT CONTAINER RECYCLING COALITION",
+    "quarters": [
+      {
+        "quarter": "1st",
+        "session": "2025-2026",
+        "generalLobbying": 2250,
+        "pucLobbying": 0,
+        "lobbiedOn": "Legislature: SB 501; SB 1325."
+      },
+      {
+        "quarter": "2nd",
+        "session": "2025-2026",
+        "generalLobbying": 2550,
+        "pucLobbying": 0,
+        "lobbiedOn": "Legislature: AB 1325. Cal Recycle: Used Oil EPR."
+      },
+      {
+        "quarter": "3rd",
+        "session": "2025-2026",
+        "generalLobbying": 750,
+        "pucLobbying": 0,
+        "lobbiedOn": "Legislature: AB 1325; SB 501."
+      },
+      {
+        "quarter": "4th",
+        "session": "2025-2026",
+        "generalLobbying": 600,
+        "pucLobbying": 0,
+        "lobbiedOn": "CalEPA. CalRecycle: Used oil recycling. DTSC: AB 1325. ESTM: AB 1325 used oil EPR. ANR: AB 1325."
+      },
+      {
+        "quarter": "5th",
+        "session": "2025-2026",
+        "generalLobbying": 1650,
+        "pucLobbying": 0,
+        "lobbiedOn": "Legislature: AB 2245. Cal Recycle: Used oil EPR proposal; AB 2245."
+      },
+      {
+        "quarter": "6th",
+        "session": "2025-2026",
+        "generalLobbying": 2325,
+        "pucLobbying": 0,
+        "lobbiedOn": "Governors Office: AB 2245. Legislature: AB 2245; SB 54. DTSC: AB 2245; Empty containers."
+      },
+      {
+        "quarter": "7th",
+        "session": "2025-2026",
+        "generalLobbying": 864,
+        "pucLobbying": 0,
+        "lobbiedOn": "Legislature: AB 2253."
       }
     ]
   },
@@ -147282,7 +147398,7 @@
         "session": "2025-2026",
         "generalLobbying": 2347,
         "pucLobbying": 0,
-        "lobbiedOn": "Legislature, re: AB 1776; AB 2253; AB 817; Autonomous Equipment; SB 54; Greenhouse Gas Reduction Fund; Safe and Affordable Funding for Equity and Resilience program; Goatherder issues; Funding Agricultural Replacement Measures for Emission Reductions Program. Office of the Governor, re: AB 2253; AB 817; AB 2227; AB 2646; Autonomous Equipment. Department of Pesticide Regulation, re: Pesticide Treated Seeds; Sustainable Pest Management. Office of Environmental Heal Hazard Assessment, re: 1,4-Dioxane in Drinking Water issues; Inhalation Unit Risk Factor for Acrolein; Inhalation Unit Risk Factor for Ethylene Oxide; 1b\u0011Bromopropane and Diethanolamine issues. California Air Resources Board, re: Air Toxics Reduction issues; Modeling NOx issues; fertilizer issues; Sustainable Groundwater Management Act; Funding Agricultural Replacement Measures for Emission Reductions Program; SB 253; Greenhouse Gas Reduction reporting. CalRecycle, re: Individual Source Reduction Plan; SB 54; Proposed Producer Responsibility Plan. CalOSHA, re: Workplace Violence issues; Heat Illness Prevention. California Department of Food and Agriculture, re: Irrigated Lands Regulatory Program; SB 54; Land Equity issues; Invasive Species issues."
+        "lobbiedOn": "Legislature, re: AB 1776; AB 2253; AB 817; Autonomous Equipment; SB 54; Greenhouse Gas Reduction Fund; Safe and Affordable Funding for Equity and Resilience program; Goatherder issues; Funding Agricultural Replacement Measures for Emission Reductions Program. Office of the Governor, re: AB 2253; AB 817; AB 2227; AB 2646; Autonomous Equipment. Department of Pesticide Regulation, re: Pesticide Treated Seeds; Sustainable Pest Management. Office of Environmental Health Hazard Assessment, re: 1,4-Dioxane in Drinking Water issues; Inhalation Unit Risk Factor for Acrolein; Inhalation Unit Risk Factor for Ethylene Oxide; 1 Bromopropane and Diethanolamine issues. California Air Resources Board, re: Air Toxics Reduction issues; Modeling NOx issues; fertilizer issues; Sustainable Groundwater Management Act; Funding Agricultural Replacement Measures for Emission Reductions Program; SB 253; Greenhouse Gas Reduction reporting. CalRecycle, re: Individual Source Reduction Plan; SB 54; Proposed Producer Responsibility Plan. CalOSHA, re: Workplace Violence issues; Heat Illness Prevention. California Department of Food and Agriculture, re: Irrigated Lands Regulatory Program; SB 54; Land Equity issues; Invasive Species issues."
       }
     ]
   },
@@ -167714,6 +167830,11 @@
     ]
   },
   {
+    "id": "1498988",
+    "name": "QUANTUM CAPITAL GROUP",
+    "quarters": []
+  },
+  {
     "id": "1146653",
     "name": "QUEST DIAGNOSTICS INCORPORATED",
     "quarters": [
@@ -168693,6 +168814,61 @@
         "generalLobbying": 9000,
         "pucLobbying": 0,
         "lobbiedOn": "N/A"
+      }
+    ]
+  },
+  {
+    "id": "1144286",
+    "name": "RE-INSURANCE ASSOCIATION OF AMERICA",
+    "quarters": [
+      {
+        "quarter": "1st",
+        "session": "2025-2026",
+        "generalLobbying": 15000,
+        "pucLobbying": 0,
+        "lobbiedOn": "Lobbied the legislature and Ca Department of Insurance regarding reinsurance"
+      },
+      {
+        "quarter": "2nd",
+        "session": "2025-2026",
+        "generalLobbying": 15000,
+        "pucLobbying": 0,
+        "lobbiedOn": "Nothing to report"
+      },
+      {
+        "quarter": "3rd",
+        "session": "2025-2026",
+        "generalLobbying": 15000,
+        "pucLobbying": 0,
+        "lobbiedOn": "Nothing to report"
+      },
+      {
+        "quarter": "4th",
+        "session": "2025-2026",
+        "generalLobbying": 15000,
+        "pucLobbying": 0,
+        "lobbiedOn": "Legislature: Wildfire fund, SB 254"
+      },
+      {
+        "quarter": "5th",
+        "session": "2025-2026",
+        "generalLobbying": 15000,
+        "pucLobbying": 0,
+        "lobbiedOn": "Legislature: Wildfire fund, SB 254"
+      },
+      {
+        "quarter": "6th",
+        "session": "2025-2026",
+        "generalLobbying": 15000,
+        "pucLobbying": 0,
+        "lobbiedOn": "Legislature: Wildfire fund, SB 254 report, SB 354"
+      },
+      {
+        "quarter": "7th",
+        "session": "2025-2026",
+        "generalLobbying": 15000,
+        "pucLobbying": 0,
+        "lobbiedOn": "SB 354; Wildfire liability; Governor?s Office: Wildfire liability"
       }
     ]
   },
@@ -170227,61 +170403,6 @@
         "generalLobbying": 15000,
         "pucLobbying": 0,
         "lobbiedOn": "NONE."
-      }
-    ]
-  },
-  {
-    "id": "1144286",
-    "name": "REINSURANCE ASSOCIATION OF AMERICA",
-    "quarters": [
-      {
-        "quarter": "1st",
-        "session": "2025-2026",
-        "generalLobbying": 15000,
-        "pucLobbying": 0,
-        "lobbiedOn": "Lobbied the legislature and Ca Department of Insurance regarding reinsurance"
-      },
-      {
-        "quarter": "2nd",
-        "session": "2025-2026",
-        "generalLobbying": 15000,
-        "pucLobbying": 0,
-        "lobbiedOn": "Nothing to report"
-      },
-      {
-        "quarter": "3rd",
-        "session": "2025-2026",
-        "generalLobbying": 15000,
-        "pucLobbying": 0,
-        "lobbiedOn": "Nothing to report"
-      },
-      {
-        "quarter": "4th",
-        "session": "2025-2026",
-        "generalLobbying": 15000,
-        "pucLobbying": 0,
-        "lobbiedOn": "Legislature: Wildfire fund, SB 254"
-      },
-      {
-        "quarter": "5th",
-        "session": "2025-2026",
-        "generalLobbying": 15000,
-        "pucLobbying": 0,
-        "lobbiedOn": "Legislature: Wildfire fund, SB 254"
-      },
-      {
-        "quarter": "6th",
-        "session": "2025-2026",
-        "generalLobbying": 15000,
-        "pucLobbying": 0,
-        "lobbiedOn": "Legislature: Wildfire fund, SB 254 report, SB 354"
-      },
-      {
-        "quarter": "7th",
-        "session": "2025-2026",
-        "generalLobbying": 15000,
-        "pucLobbying": 0,
-        "lobbiedOn": "SB 354; Wildfire liability; Governor?s Office: Wildfire liability"
       }
     ]
   },
@@ -189062,33 +189183,6 @@
     ]
   },
   {
-    "id": "1488644",
-    "name": "SILVER ROCK CAPITAL PARTNERS LP",
-    "quarters": [
-      {
-        "quarter": "5th",
-        "session": "2025-2026",
-        "generalLobbying": 0,
-        "pucLobbying": 0,
-        "lobbiedOn": "NONE"
-      },
-      {
-        "quarter": "6th",
-        "session": "2025-2026",
-        "generalLobbying": 721.14,
-        "pucLobbying": 0,
-        "lobbiedOn": "CONTACTED CALPERS REGARDING INVESTMENT OPPORTUNITIES."
-      },
-      {
-        "quarter": "7th",
-        "session": "2025-2026",
-        "generalLobbying": 0,
-        "pucLobbying": 0,
-        "lobbiedOn": "NONE"
-      }
-    ]
-  },
-  {
     "id": "1434414",
     "name": "SILVER ROCK FINANCIAL LP",
     "quarters": [
@@ -206933,6 +207027,11 @@
     ]
   },
   {
+    "id": "1498664",
+    "name": "TRIDENT MANAGEMENT, LLC",
+    "quarters": []
+  },
+  {
     "id": "1404944",
     "name": "TRILLIUM USA COMPANY, LLC D.B.A. TRILLIUM CNG",
     "quarters": [
@@ -210788,7 +210887,7 @@
         "session": "2025-2026",
         "generalLobbying": 16952.5,
         "pucLobbying": 0,
-        "lobbiedOn": "Legislature, re: Dredging issues; water infrastructure; AB 1603; AB 2227; AB 2447; SB 1161. California Department of Food and Agriculture, re: Invasive species; SB 54; regulatory alignment study; pest issues; resilient and sustainable agriculture. Department of Pesticide Regulation, re: Pest issues; Sustainable Pest Management. CalRecycle, re: SB 54; needs assessment issues. California Air Resources Board, re: Impacts of air pollution on metabolic health. State Water Resources Control Board, re: Sustainable Groundwater Management Act. California Labor and Workforce Development Agency, re: Wages and hours."
+        "lobbiedOn": "Office of the Governor, re: AB 2227. Department of Pesticide Regulation, re: Pesticide Treated Seeds. Office of Environmental Health Hazard Assessment, re: Naturally Occurring Chemicals Regulation; Prop 65. Department of Pesticide Regulation, re: Pesticide Treated Seed issues; Sustainable Pest Management. California Department of Food and Agriculture, re: Irrigated Lands Regulatory Program; SB 54; Land Equity issues. California Air Resources Board, re: Modeling NOx issues; fertilizer issues; Sustainable Groundwater Management Act; SB 253; Greenhouse Gas Reduction reporting."
       }
     ]
   },
@@ -216532,6 +216631,13 @@
         "generalLobbying": 78959.89,
         "pucLobbying": 0,
         "lobbiedOn": "Legislative: SB1257, SB1422, SB942, AB1586, AB2161, AB1731, AB1537 Budget: funding for community-based organizations Regulatory: HCAI: promotoras/CHW implementation; CHHS: CBO funding; DHCS: CHW implementation"
+      },
+      {
+        "quarter": "7th",
+        "session": "2025-2026",
+        "generalLobbying": 22605.94,
+        "pucLobbying": 0,
+        "lobbiedOn": "Legislative: SB1257, SB1422, SB942, AB1586, AB2161, AB1731, AB1537 Budget: funding for community-based organizations Regulatory: HCAI: promotoras/CHW implementation; CHHS: CBO funding; DHCS: CHW implementation"
       }
     ]
   },
@@ -218805,6 +218911,13 @@
         "generalLobbying": 45962.2,
         "pucLobbying": 0,
         "lobbiedOn": "AB 35 AB 1577 AB 1754 AB 2469 AB 2619 AB 2777 SB 935 SB 986"
+      },
+      {
+        "quarter": "7th",
+        "session": "2025-2026",
+        "generalLobbying": 33900,
+        "pucLobbying": 0,
+        "lobbiedOn": "AB 6 AB 35 AB 113 AB 114 AB 638 AB 1577 AB 1754 AB 2469 AB 2619 AB 2777 ACR 32 SB 74 SB 113 SB 114 SB 445 SB 601 SB 935"
       }
     ]
   },
@@ -224091,6 +224204,11 @@
         "lobbiedOn": "LEGISLATURE, GOVERNOR'S OFFICE RE: SUSTAINABLE AVIATION FUEL (SAF) TAX CREDIT BUDGET PROPOSAL"
       }
     ]
+  },
+  {
+    "id": "1498921",
+    "name": "WORLD OIL CORP. AND ITS AFFILIATE DEMENNO KERDOON DBA WORLD OIL RECYCLING",
+    "quarters": []
   },
   {
     "id": "1463171",
