@@ -32947,7 +32947,7 @@
       {
         "quarter": "7th",
         "session": "2025-2026",
-        "generalLobbying": 1000,
+        "generalLobbying": 1100,
         "pucLobbying": 0,
         "lobbiedOn": "CALIFORNIA STATE LEGISLATURE REGARDING: AB 685, AB 801, AB 1857, AB 2116, AB 2315, AND SB 1420"
       }
@@ -34927,6 +34927,13 @@
         "generalLobbying": 70051.88,
         "pucLobbying": 0,
         "lobbiedOn": "Agencies: Legislature and Administration Issues: Title Protection, Budget, workforce issues, BRN, CRNAs on medical staff, protection of CRNA independent practice, CDPH, AB 876"
+      },
+      {
+        "quarter": "5th",
+        "session": "2025-2026",
+        "generalLobbying": 92000,
+        "pucLobbying": 0,
+        "lobbiedOn": "SB 1302; LEGISLATURE,GOVERNORS OFFICE,DEPARTMENT OF HEALTH CARE ACCESS AND INFORMATION RE: RURAL HEALTH TRANSFORMATION PROGRAM GRANT; BOARD OF REGISTERED NURSING RE: SUNSET REVIEW"
       },
       {
         "quarter": "5th",
@@ -153775,6 +153782,11 @@
     ]
   },
   {
+    "id": "1499099",
+    "name": "OSL GUIDE, LLC",
+    "quarters": []
+  },
+  {
     "id": "1362228",
     "name": "OSP, LLC",
     "quarters": [
@@ -190257,6 +190269,11 @@
     ]
   },
   {
+    "id": "1499095",
+    "name": "SNOWSPORT SAFETY FOUNDATION",
+    "quarters": []
+  },
+  {
     "id": "1146531",
     "name": "SOBOBA BAND OF LUISENO INDIANS",
     "quarters": [
@@ -213434,6 +213451,11 @@
         "lobbiedOn": "None"
       }
     ]
+  },
+  {
+    "id": "1498868",
+    "name": "VALID8 FINANCIAL INC.",
+    "quarters": []
   },
   {
     "id": "1467417",
